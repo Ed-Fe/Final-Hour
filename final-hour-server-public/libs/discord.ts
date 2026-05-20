@@ -211,4 +211,9 @@ export default class discord_intergration {
         }
     }
 }
-if (!("FH_NO_DISCORD" in process.env)) client.login(consts.DISCORD_TOKEN);
+const discordToken =
+    process.env.DISCORD_TOKEN ??
+    (consts as { DISCORD_TOKEN?: string }).DISCORD_TOKEN;
+if (!("FH_NO_DISCORD" in process.env) && discordToken) {
+    client.login(discordToken);
+}

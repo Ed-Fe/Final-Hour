@@ -20,7 +20,6 @@ import Server from "../../networking";
 import { LogEntry, LogQuery, LoggedEntry } from "./log_types";
 import Log from "./log";
 import Ticket from "./tickets";
-import { dataTypeClassOrInstanceToInstance } from "@sequelize/core/_non-semver-use-at-your-own-risk_/dialects/abstract/data-types-utils.js";
 import Player from "../../objects/player";
 import IPBan from "./ipbans";
 @Table({

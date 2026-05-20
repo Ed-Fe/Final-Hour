@@ -5,6 +5,8 @@ import Log from "./models/log";
 import Ticket from "./models/tickets";
 import Behavior from "./models/behavior";
 import IPBan from "./models/ipbans";
+
+const { SqliteDialect } = require("@sequelize/sqlite3");
 export default class Database {
     static readonly path = "database.sqlite3";
     readonly server: Server;
@@ -16,12 +18,14 @@ export default class Database {
     readonly IPBans = IPBan;
     constructor(server: Server) {
         this.server = server;
-        this.db = new Sequelize({
-            dialect: "sqlite",
-            storage: Database.path,
-            models: [User, Log, Ticket, Behavior, IPBan],
-            logging: false,
-        });
+        this.db = new Sequelize(
+            {
+                dialect: SqliteDialect,
+                storage: Database.path,
+                models: [User, Log, Ticket, Behavior, IPBan],
+                logging: false,
+            } as any
+        );
     }
     async initialize(): Promise<void> {
         await this.db.authenticate();

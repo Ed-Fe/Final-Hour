@@ -11,39 +11,42 @@ Final Hour is an open-source, audio-based game inspired by the Zombies mode in t
 
 ## Getting Started
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+These instructions will get the client running with the current pinned dependency set.
 
 ### Prerequisites
 
-Before you begin, ensure you have [Pipenv](https://pipenv.pypa.io/en/latest/) installed. If you don't have it, you can install it using pip:
+Install the following first:
+
+* Python 3.13.x
+* Pipenv
 
 ```sh
-pip install pipenv
+python -m pip install --upgrade pip pipenv
 ```
 
 ### Installation
 
-1.  Clone the repository to your local machine:
+1. Clone the repository:
 
-    ```sh
-    git clone https://github.com/lower-elements/final-hour-client-public.git
-    ```
+   ```sh
+   git clone https://github.com/lower-elements/final-hour-client-public.git
+   ```
 
-2.  Navigate to the project directory:
+2. Enter the project directory:
 
-    ```sh
-    cd final-hour-client-public
-    ```
+   ```sh
+   cd final-hour-client-public
+   ```
 
-3.  Install the project dependencies using Pipenv:
+3. Create the virtual environment and install the locked dependencies:
 
-    ```sh
-    pipenv install
-    ```
+   ```sh
+   pipenv sync --dev
+   ```
 
 ### Running the Game
 
-To play the game, run the following command in the project's root directory on a Windows machine:
+Run the client from the project root:
 
 ```sh
 pipenv run python final_hour.py

@@ -216,7 +216,7 @@ export default class Server extends EventEmitter<Server> {
                 range: data.range ?? 1,
                 sounds_path: data.sounds_path ?? `weapons/${name}`,
                 reserved_ammo: data.max_reserve_ammo ?? 0,
-                fire_time: 1000 / data.bullets_per_second ?? -1,
+                fire_time: 1000 / (data.bullets_per_second ?? -1),
                 reload_time: data.reload_time ?? -1,
                 shot_cost: data.shot_cost ?? 1,
                 upgraded: upgraded,
