@@ -1,4 +1,4 @@
-﻿final-hour-server@0.0.0 D:\git\Final-Hour\final-hour-server-public
+final-hour-server@0.0.0 D:\git\Final-Hour\server
 +-- @sequelize/core@7.0.0-alpha.48
 +-- @sequelize/sqlite3@7.0.0-alpha.48
 +-- @supercharge/strings@1.29.1
@@ -23,4 +23,3 @@
 +-- ts-node@10.9.2
 +-- typescript@5.9.3
 `-- xmldoc@2.0.3
-
